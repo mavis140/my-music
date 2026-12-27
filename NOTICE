@@ -1,0 +1,42 @@
+# Notices
+
+My Music is licensed under the GPL-3.0-or-later (`LICENSE`).
+
+## Nubston Radio Manager
+
+My Music began in December 2026 as a change to Nubston Radio Manager 0.2.6 by Cornelius Nubston
+(GPL-3.0-or-later, <https://app.radicle.xyz/nodes/radicle.gort.dev/rad:z74TqvKzWjnkgZ29cQatmRGjKCVJ>).
+From it, changed: how the title's memory, radio, car, pause and volume are read (`src/game.rs`,
+`src/car.rs`), how the radio wheel's widgets are found (`src/wheel.rs`), the decoder and resampler
+(`src/decode.rs`, `src/resample.rs`), reading programs' output (`src/run.rs`) and the levels in
+`src/mix.rs`. This is not a release of Nubston Radio Manager.
+
+## Spotify Radio
+
+Nubston Radio Manager is a derivative of Spotify Radio's native Linux adapter, from LARP-SpotifyRadio
+commit `21629736fa5b02dc9c4e001efc9fedbe14d8e981` (GPL-3.0-or-later). Alex Guale Muñoz created the
+original project: <https://github.com/alexguale0508/LARP-SpotifyRadio>. `src/mix.rs` is a port to Rust
+of its `SpatialProcessor.h` and `SpatialMix.h`.
+
+## PengVIn
+
+- `src/font.rs` is adapted from PengVIn's `rico` crate (GPL-3.0-or-later). It reads the title's own
+  font from memory while the title starts. No file of the title is included or written to disk.
+- The address and arguments of the title's menu sound function (`src/sound.rs`) are from PengVIn's own
+  menu, and the levels of the radio wheel's volume (`src/car.rs`) from its Radio volume mod (both
+  GPL-3.0-or-later).
+- `sdk/pengvin-mod/` is the community repository's native mod SDK, unchanged (MIT,
+  `sdk/pengvin-mod/LICENSE`).
+
+## Libraries, unmodified from crates.io
+
+- Symphonia 0.6 by Philip Deljanov and contributors (MPL-2.0, <https://github.com/pdeljanov/Symphonia>)
+- zune-jpeg and zune-core (MIT, Apache-2.0 or Zlib, <https://github.com/etemesi254/zune-image>)
+- serde_json, sha2 and flate2 (MIT or Apache-2.0), and what they need; `Cargo.lock` lists every one
+
+## Not included
+
+yt-dlp (<https://github.com/yt-dlp/yt-dlp>) and Deno (<https://deno.com>) are downloaded from their own
+releases when the first song is added.
+
+The icon is original artwork.

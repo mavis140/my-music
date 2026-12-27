@@ -1,0 +1,9 @@
+name = "My Music"
+version = "0.1.0"
+author = "mavis140, based on Nubston Radio Manager by Cornelius Nubston"
+description = "Your own songs in the car: find them with an app on the in-title phone, and play them from a row of their own on the radio wheel. Songs come from YouTube. The first song you add also downloads yt-dlp and Deno (about 84 MB), once."
+library = "libmy_music.so"
+abi = "1.7"
+# For curl and yt-dlp, which find and load the songs: the title itself stays offline.
+network = true
+enabled = false
